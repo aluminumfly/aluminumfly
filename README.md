@@ -1,5 +1,5 @@
 #### Fullstack developer & privacy enthusiast
-_U might find these interesting_  
+visit my [blog](https://aluminumfly.github.io)
 
 [![vsum on GitHub](https://img.shields.io/badge/GitHub-vsum-blue?logo=github&style=flat-square)](https://github.com/aluminumfly/vsum)
 [![winless on GitHub](https://img.shields.io/badge/GitHub-winless-blue?logo=github&style=flat-square)](https://github.com/aluminumfly/winless)
